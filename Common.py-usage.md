@@ -40,3 +40,11 @@ changes a setting in the database
 c.get_alarmTime()
 
 `alarmTime = c.get_alarmTime()`
+
+### set database settings
+
+settings = {user:user, password: 'lololol'}
+
+ set_database_settings(settings):
+
+changes the user, password and database used by common
